@@ -1,0 +1,6 @@
+node_modules/
+.agents/
+Sourse/
+.env
+.env.local
+*.log
